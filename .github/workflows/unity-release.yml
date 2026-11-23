@@ -106,6 +106,7 @@ jobs:
       - name: Publish signed Android APK
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: necromancer-unity-signed-release-apk
           path: build/**/*.apk
           if-no-files-found: error
